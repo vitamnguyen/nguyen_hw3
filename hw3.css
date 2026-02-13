@@ -1,0 +1,55 @@
+
+
+body {
+    font: helvetica; /* can set font-style, font-weight, font-size, line-height, and font-family w font*/
+}
+
+p {
+    font-family: Calibri;
+}  
+
+h1, h2 {
+    font-family: "Courier New";
+    color: red;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+a:link {
+    color: red;     /* not visited link is red */
+}
+
+a:visited {
+    color:green     /* visited link is green */
+}
+
+
+input[type="submit"]:hover {
+    background-color: red;
+}
+
+input[type="submit"]:active {
+    background-color: green;    /*turns green when active/while being clicked*/
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: lower-roman;
+}
+
+table tr:nth-child(even) {
+    background-color: lightgray;
+
+}
+
+table tr:hover {
+    background-color: lightblue;
+}

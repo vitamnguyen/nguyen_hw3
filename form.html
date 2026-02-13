@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="hw3.css">
+    <title>Form Page</title>
+</head>
+<body>
+    <h2>Let's learn more!</h2>
+    <h4><a href="index.html">To go back to the main page, press here</a></h4>
+    
+    <form>
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" required>
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+        <br><br>
+        </div>
+
+        <div>
+            <p>Which Cofftea location is your favorite?</p>
+            <input type="radio" id="la" name="state" value="la">
+            <label for="la">Los Angeles</label><br>
+
+            <input type="radio" id="pp" name="state" value="pp">
+            <label for="pp">Pacific Palisades</label><br>
+
+            <input type="radio" id="lb" name="state" value="lb">
+            <label for="lb">Long Beach</label>
+            <br><br>
+
+            <p>Are you a coffee or tea lover?:</p>
+            <input type="checkbox" id="coffee" name="drink" value="coffee">
+            <label for="coffee">Coffee</label><br>
+            <input type="checkbox" id="tea" name="drink" value="tea">
+            <label for="tea">Tea</label><br>
+        <br><br>
+            <label for="food">Choose your favorite food from our baked goods:</label><br>
+            <select id="food" name="food" multiple size="4">
+                <option value="croissant">Croissant</option>
+                <option value="muffin">Muffin</option> 
+                <option value="scone">Scone</option>
+                <option value="sandwich">Sandwich</option>
+            </select> 
+        <br><br>
+
+            <label for="today">What is the date today?</label>
+            <input type="date" id="today" name="today" required><br><br>
+        
+        </div>
+
+        <div>
+            <input type="submit" value="submit">
+        </div>
+    </form>
+</body>
+</html>
